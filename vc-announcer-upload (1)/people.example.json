@@ -1,0 +1,12 @@
+{
+  "123456789012345678": {
+    "name": "Jeremy",
+    "phrase": "The legend {name} has arrived",
+    "accent": "co.uk",
+    "sound": "fanfare.wav"
+  },
+  "some_username": {
+    "phrase": "Oh no, it's {name}",
+    "sound": "none"
+  }
+}

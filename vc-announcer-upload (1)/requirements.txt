@@ -1,0 +1,6 @@
+discord.py[voice]>=2.7.1
+# davey 0.2+ breaks voice (silent audio) with current discord.py releases.
+davey>=0.1.7,<0.2
+python-dotenv>=1.0
+gTTS>=2.5
+imageio-ffmpeg>=0.5
